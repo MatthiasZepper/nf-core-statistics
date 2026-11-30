@@ -2211,6 +2211,7 @@
     "Mia0509",
     "yulong-su",
     "odessiarose",
+    "birkiy",
     "phupe",
     "jrosner",
     "KatrinPla",
@@ -2745,7 +2746,6 @@
     "Hazelhuangup",
     "ayirm",
     "sbreuch",
-    "birkiy",
     "annaasklof",
     "ktruve",
     "Tabea01",
@@ -2862,6 +2862,7 @@
     "twrightsman",
     "karthickbrlab",
     "fanninpm",
+    "EdoardoGiussani",
     "EmmanuelLabaronne",
     "dkolbe",
     "jomoxi",
@@ -3637,13 +3638,13 @@
     "logolyte",
     "FPetitprez"
   ],
-  "numberOfPullRequestNew": 1179,
+  "numberOfPullRequestNew": 1153,
   "p50NumberOfNewPullsPerWeek": 77,
   "p50NumberOfNewContributorsPerWeek": 7,
-  "p50SecondsToClosePulls": 34536,
+  "p50SecondsToClosePulls": 34091,
   "p50SecondsToCloseIssues": 189096,
-  "meanNumberOfNewPullsPerWeek": 96.66013071895425,
-  "meanNumberOfNewContributorsPerWeek": 7.813449023861171,
-  "meanSecondsToClosePulls": 133113.41899915182,
-  "meanSecondsToCloseIssues": 290585.1461538462
+  "meanNumberOfNewPullsPerWeek": 96.68191721132898,
+  "meanNumberOfNewContributorsPerWeek": 7.815618221258134,
+  "meanSecondsToClosePulls": 128612.28187337381,
+  "meanSecondsToCloseIssues": 287679.34146341466
 }
