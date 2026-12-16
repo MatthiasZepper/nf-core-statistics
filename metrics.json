@@ -3630,6 +3630,7 @@
     "assemkadry",
     "southalabamamaria",
     "bgruening",
+    "Username-felix-is-not-available",
     "rborkowski-natera",
     "WorldianAI",
     "tbrown91",
@@ -3656,6 +3657,7 @@
     "assemkadry",
     "southalabamamaria",
     "bgruening",
+    "Username-felix-is-not-available",
     "rborkowski-natera",
     "WorldianAI",
     "tbrown91",
@@ -3666,13 +3668,13 @@
     "sychen9584",
     "axiomcura"
   ],
-  "numberOfPullRequestNew": 1525,
+  "numberOfPullRequestNew": 1572,
   "p50NumberOfNewPullsPerWeek": 77,
   "p50NumberOfNewContributorsPerWeek": 7,
-  "p50SecondsToClosePulls": 41695,
-  "p50SecondsToCloseIssues": 482845,
-  "meanNumberOfNewPullsPerWeek": 98.54978354978356,
-  "meanNumberOfNewContributorsPerWeek": 7.8405172413793105,
-  "meanSecondsToClosePulls": 130880.13704918032,
-  "meanSecondsToCloseIssues": 615126
+  "p50SecondsToClosePulls": 36312,
+  "p50SecondsToCloseIssues": 417183,
+  "meanNumberOfNewPullsPerWeek": 98.63203463203463,
+  "meanNumberOfNewContributorsPerWeek": 7.842672413793103,
+  "meanSecondsToClosePulls": 127813.37913486005,
+  "meanSecondsToCloseIssues": 604344.0215827338
 }
