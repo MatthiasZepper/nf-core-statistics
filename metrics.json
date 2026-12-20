@@ -1813,6 +1813,7 @@
     "stephschoeman",
     "naurasd",
     "nekrut",
+    "southalabamamaria",
     "tbugfinder",
     "patrickbryant1",
     "tarak77",
@@ -3634,7 +3635,6 @@
     "JD2112",
     "dpatel511",
     "assemkadry",
-    "southalabamamaria",
     "bgruening",
     "Username-felix-is-not-available",
     "tkmamidi",
@@ -3661,7 +3661,6 @@
     "JD2112",
     "dpatel511",
     "assemkadry",
-    "southalabamamaria",
     "bgruening",
     "Username-felix-is-not-available",
     "tkmamidi",
@@ -3676,13 +3675,13 @@
     "aretasg",
     "Annenberg-Grindr"
   ],
-  "numberOfPullRequestNew": 1574,
+  "numberOfPullRequestNew": 1552,
   "p50NumberOfNewPullsPerWeek": 78,
   "p50NumberOfNewContributorsPerWeek": 7,
-  "p50SecondsToClosePulls": 31333,
-  "p50SecondsToCloseIssues": 327398,
-  "meanNumberOfNewPullsPerWeek": 99.11688311688312,
+  "p50SecondsToClosePulls": 27986,
+  "p50SecondsToCloseIssues": 257434,
+  "meanNumberOfNewPullsPerWeek": 99.16233766233766,
   "meanNumberOfNewContributorsPerWeek": 7.859913793103448,
-  "meanSecondsToClosePulls": 118523.04510800508,
-  "meanSecondsToCloseIssues": 525998.5641025641
+  "meanSecondsToClosePulls": 115287.29445876289,
+  "meanSecondsToCloseIssues": 479761.7338129496
 }
