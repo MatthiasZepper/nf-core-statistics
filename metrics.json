@@ -1261,6 +1261,7 @@
     "grunwald",
     "malghuraybi",
     "jorondo1",
+    "simonjeanneau",
     "hmenager",
     "saharai",
     "seth-biorad",
@@ -3599,7 +3600,6 @@
     "sdhutchins",
     "asafrastyanCRUK",
     "Aravind-sunda",
-    "simonjeanneau",
     "mfranlab",
     "kate-bowers-broad",
     "gerbeldo",
@@ -3684,13 +3684,13 @@
     "Annenberg-Grindr",
     "JannikGeissner"
   ],
-  "numberOfPullRequestNew": 1575,
-  "p50NumberOfNewPullsPerWeek": 78,
+  "numberOfPullRequestNew": 1553,
+  "p50NumberOfNewPullsPerWeek": 79,
   "p50NumberOfNewContributorsPerWeek": 7,
-  "p50SecondsToClosePulls": 23254,
-  "p50SecondsToCloseIssues": 210182,
-  "meanNumberOfNewPullsPerWeek": 99.21382289416847,
+  "p50SecondsToClosePulls": 24810,
+  "p50SecondsToCloseIssues": 216300,
+  "meanNumberOfNewPullsPerWeek": 99.2742980561555,
   "meanNumberOfNewContributorsPerWeek": 7.858064516129033,
-  "meanSecondsToClosePulls": 109579.85587301587,
-  "meanSecondsToCloseIssues": 409039.5804195804
+  "meanSecondsToClosePulls": 108770.71538956858,
+  "meanSecondsToCloseIssues": 397052.36496350367
 }
