@@ -3286,6 +3286,7 @@
     "eileen-xue",
     "mimitair",
     "eascarrunz",
+    "Annenberg-Grindr",
     "nemartins",
     "BrunoBertolasi",
     "fka21",
@@ -3657,8 +3658,9 @@
     "abjanssen",
     "aretasg",
     "crisiev",
-    "Annenberg-Grindr",
-    "shaaravraghu"
+    "AravindSuresh-Bio",
+    "shaaravraghu",
+    "lucian-garz"
   ],
   "namesOfContributorsNew": [
     "kotofos",
@@ -3680,16 +3682,17 @@
     "abjanssen",
     "aretasg",
     "crisiev",
-    "Annenberg-Grindr",
-    "shaaravraghu"
+    "AravindSuresh-Bio",
+    "shaaravraghu",
+    "lucian-garz"
   ],
-  "numberOfPullRequestNew": 1403,
+  "numberOfPullRequestNew": 1375,
   "p50NumberOfNewPullsPerWeek": 78,
   "p50NumberOfNewContributorsPerWeek": 7,
-  "p50SecondsToClosePulls": 25637,
-  "p50SecondsToCloseIssues": 162917,
-  "meanNumberOfNewPullsPerWeek": 99.2521551724138,
-  "meanNumberOfNewContributorsPerWeek": 7.849785407725322,
-  "meanSecondsToClosePulls": 90201.90876692801,
-  "meanSecondsToCloseIssues": 322943.7301587302
+  "p50SecondsToClosePulls": 27024,
+  "p50SecondsToCloseIssues": 165669,
+  "meanNumberOfNewPullsPerWeek": 99.28879310344827,
+  "meanNumberOfNewContributorsPerWeek": 7.854077253218884,
+  "meanSecondsToClosePulls": 89268.51490909091,
+  "meanSecondsToCloseIssues": 331202.94488188974
 }
